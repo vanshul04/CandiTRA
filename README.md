@@ -8,7 +8,23 @@
 
 Canditra is a full-stack, enterprise-grade AI recruitment platform built with **React 18**, **FastAPI**, **LiveKit WebRTC**, **Gemini Live**, and **SQLAlchemy 2**. It automates candidate sourcing, skill testing, realtime video interviewing, and hiring decisions through specialized AI agents and sandboxed evaluation engines.
 
----
+<img width="1871" height="902" alt="image" src="https://github.com/user-attachments/assets/f87c4aa5-a346-42be-ad97-55621cbada0f" />
+<img width="1847" height="887" alt="image" src="https://github.com/user-attachments/assets/35675c3f-136f-4b1f-86b5-d5704246622d" />
+
+##Placement Head Dashboard
+
+<img width="1850" height="732" alt="image" src="https://github.com/user-attachments/assets/2428393a-5a7d-4b07-9edb-3b9b29af2fa6" />
+
+
+##Student Dashboard
+
+<img width="1885" height="902" alt="image" src="https://github.com/user-attachments/assets/7f283273-6818-486a-994e-b9b855e193d7" />
+
+##AI INTERVIEW 
+<img width="1882" height="867" alt="image" src="https://github.com/user-attachments/assets/61c9fa40-0ea7-4346-b744-a85206ec44bb" />
+
+
+
 
 ## Key Capabilities
 
